@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="900" viewBox="0 0 640 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08121f"/>
+      <stop offset="1" stop-color="#0d1a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="900" rx="48" fill="url(#bg)"/>
+  <rect x="56" y="72" width="528" height="5" rx="2.5" fill="#7dd3fc"/>
+  <text x="56" y="124" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#7dd3fc">SPEAKER TALK</text>
+  <text x="56" y="176" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Vinith Aswath</text>
+  <text x="56" y="226" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#7dd3fc">ABOUT THE SPEAKER</text>
+  <text x="56" y="262" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#e2f0fa">Tech Lead &amp; Senior SW Engineer</text>
+  <text x="56" y="300" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#e2f0fa">at Walmart Global Tech.</text>
+  <text x="56" y="360" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#e2f0fa">Speaker &amp; Tech Mentor.</text>
+  <text x="56" y="420" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#e2f0fa">Session: “VibeCoding your</text>
+  <text x="56" y="458" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#e2f0fa">Startup”, 1:25 PM – 2:10 PM.</text>
+  <text x="56" y="518" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#e2f0fa">Enterprise Architectures,</text>
+  <text x="56" y="556" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#e2f0fa">Agentic Workflows &amp; LLM</text>
+  <text x="56" y="594" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#e2f0fa">Orchestration.</text>
+</svg>

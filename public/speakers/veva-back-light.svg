@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="900" viewBox="0 0 640 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e5f2fb"/>
+      <stop offset="1" stop-color="#f3f9fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="900" rx="48" fill="url(#bg)"/>
+  <rect x="56" y="72" width="528" height="5" rx="2.5" fill="#00629b"/>
+  <text x="56" y="124" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#00629b">SPEAKER SESSION 2</text>
+  <text x="56" y="168" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#0b1f33">Venkateshwaran (Veva) Vanniyarajan</text>
+  <text x="56" y="226" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#00629b">ABOUT THE SPEAKER</text>
+  <text x="56" y="262" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#1e3a54">Founder at Madras Marketers.</text>
+  <text x="56" y="322" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#1e3a54">Founder at Salt Cookies and</text>
+  <text x="56" y="360" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#1e3a54">Startup Atti.</text>
+  <text x="56" y="420" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#1e3a54">Session: “Building Markets”,</text>
+  <text x="56" y="458" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#1e3a54">11:35 AM – 12:05 PM.</text>
+  <text x="56" y="518" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#1e3a54">Brand naming &amp; architecture</text>
+  <text x="56" y="556" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#1e3a54">expert. Brand &amp; startup</text>
+  <text x="56" y="594" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#1e3a54">consultant.</text>
+</svg>
