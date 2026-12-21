@@ -41,21 +41,20 @@ type SpeakerCard = {
 
 const SPEAKERS: SpeakerCard[] = [
   {
-    id: "thiaga",
-    name: "Mr. Thiyaga B",
-    role: "AVP of CaratLane (A TATA Product)",
-    badge: "Featured · Day 1 · 40–45 min + Q&A",
-    frontImage: "/speakers/thiaga-front.png",
-    frontImageLight: "/speakers/thiaga-front-light.png",
-    backImage: "/speakers/thiaga-back.svg",
-    backImageLight: "/speakers/thiaga-back-light.svg",
+    id: "arthi",
+    name: "Arthi",
+    role: "Product Support Engineer, Saama",
+    badge: "Speaker · Day 1 · Management Summit",
+    frontImage: "/speakers/arthi-front.png",
+    frontImageLight: "/speakers/arthi-front-light.png",
+    backImage: "/speakers/arthi-back.svg",
+    backImageLight: "/speakers/arthi-back-light.svg",
+    photo: "/speakers/arthi.jpg",
+    photoAlt: "Arthi",
+    photoPosition: "50% 35%",
     imageFit: "cover",
     finish: "glossy",
-    topics: [
-      "Leadership & Decision-Making",
-      "From Student Projects to Startups",
-      "Engineers in Management",
-    ],
+    bio: "Lead at She Builds Chennai.",
     featured: true,
   },
   {
